@@ -10,7 +10,9 @@ const cors =require('cors');
 const productRoute=require('./route/products');
 const app =express();
 
-mongoose.connect('mongodb+srv://mohamed:mohamedfahmy151@cluster0.zhlrx.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0');
+require('dotenv').config();
+
+mongoose.connect(process.env.MONGO_URI);
 
 
 const connection =mongoose.connection;
@@ -29,7 +31,7 @@ app.use(cors());
 
 app.use('/products',productRoute);
 
-var port =process.env.Port || 8080;
+var port = process.env.PORT || 8080;
 
 app.listen(port,()=>{
     console.log('it is working');

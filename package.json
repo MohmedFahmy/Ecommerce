@@ -10,10 +10,11 @@
   },
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Products API for an ecommerce app: Express and Mongoose on MongoDB.",
   "dependencies": {
     "body-parser": "^1.20.3",
     "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
     "express": "^4.21.2",
     "mongodb": "^4.17.2",
     "mongoose": "^8.9.2",
